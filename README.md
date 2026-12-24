@@ -14,24 +14,32 @@
 
 <br/>
 
-### 📊 &nbsp;Data Analyst
+### 🤖 &nbsp;AI Agent 개발
 
--  데이터 분석 <sub>· 
-  - `SQL` `Python` 기반 데이터 분석과 지표 설계
-  - 대시보드 구축, A/B 테스트, 리포트 자동화
+- **근거를 확인할 수 있는 LLM Agent**를 만듭니다. 판정과 계산은 코드가, 설명은 LLM이 맡습니다.
+- `LangGraph` `RAG` `Text-to-SQL` `Tool Calling` `MCP` `LLM 평가`
 
-### 🤖 &nbsp;Currently Learning — AI Agent
+### 📊 &nbsp;데이터 분석
 
-- **LLM 기반 Agent** 개발 공부
-  - `RAG` `Tool Calling` `LangGraph` `MCP` `Multi-Agent`
-  - 관심사 → *데이터 분석 자동화*, *Text-to-SQL Agent*
+- `SQL` `Python` 기반 데이터 분석과 지표 설계
+- 대시보드 구축, A/B 테스트, 리포트 자동화
 
+<br/>
+
+### 🚀 &nbsp;대표 프로젝트
+
+| 프로젝트 | 소개 | 확인한 결과 | 바로가기 |
+|---|---|---|---|
+| **[FlipFact](https://github.com/leejann-n/Flipfact)** | 식약처 고시를 근거로 화장품 전성분을 분석하는 에이전트 | 성분명 매칭 정확도 99.8% (631/632) | [데모](https://flipfact.streamlit.app) |
+| **[JobBrief](https://github.com/leejann-n/JobBrief)** | 채용 공고와 이력서로 기업 분석부터 면접 준비까지 돕는 에이전트 | 재무 Text-to-SQL 자체 평가 40문항 모두 정답 | [데모](https://jobbrief-demo.streamlit.app/) · [개발기](https://github.com/leejann-n/JobBrief/blob/main/docs/DEVLOG.md) |
+| **[SoWhat?](https://github.com/leejann-n/SoWhat-notice)** | 긴 공지에서 마감과 할 일을 원문 근거와 함께 뽑는 서비스 | 가상 공지 20건에서 추출 재현율 96.7% | [사이트](https://sowhat-notice.vercel.app) |
+| **[K-Beauty 시장 분석](https://github.com/leejann-n/kbeauty-market-analysis)** | 식약처 보고 데이터로 본 기능성 화장품 시장 | 3년 새 보고 57% 증가, 증가분의 82%는 새 업체 | [리포트](https://leejaeeun-portfolio.vercel.app/reports/kbeauty.html) · [대시보드](https://leejaeeun-portfolio.vercel.app/reports/kbeauty-dashboard.html) |
 
 <br/>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/%EC%9E%AC%EC%9D%80-%EC%9D%B4-0487b244a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://leejaeeun-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=notion&logoColor=white"/></a>
+  <a href="https://leejaeeun-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white"/></a>
   <a href="mailto:jeaeun02@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
 </p>
 
