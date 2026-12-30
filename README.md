@@ -34,7 +34,7 @@
 | **[JobBrief](https://github.com/leejann-n/JobBrief)** | 채용 공고와 이력서로 기업 분석부터 면접 준비까지 돕는 에이전트 | 재무 Text-to-SQL 자체 평가 40문항 모두 정답 | [데모](https://jobbrief-demo.streamlit.app/) · [개발기](https://github.com/leejann-n/JobBrief/blob/main/docs/DEVLOG.md) |
 | **[SoWhat?](https://github.com/leejann-n/SoWhat-notice)** | 긴 공지에서 마감과 할 일을 원문 근거와 함께 뽑는 서비스 | 가상 공지 20건에서 추출 재현율 96.7% | [사이트](https://sowhat-notice.vercel.app) |
 | **[K-Beauty 시장 분석](https://github.com/leejann-n/kbeauty-market-analysis)** | 식약처 보고 데이터로 본 기능성 화장품 시장 | 3년 새 보고 57% 증가, 증가분의 82%는 새 업체 | [리포트](https://leejaeeun-portfolio.vercel.app/reports/kbeauty.html) · [대시보드](https://leejaeeun-portfolio.vercel.app/reports/kbeauty-dashboard.html) |
-| **[와인은 처음이라](https://github.com/leejann-n/first-time-wine)** | 실제 와인 2,000종에서 한 병을 고르는 추천 게임. 취향 테스트와 와인 일기 포함 | 취향 테스트 답 조합 65,536가지에서 12유형이 약 8.3%씩 고르게 나옴 | [플레이](https://leejann-n.github.io/first-time-wine/) |
+| **[와인은 처음이라](https://github.com/leejann-n/first-time-wine)** | 와인 가게에서 일한 경험으로 만든 추천 게임. 실제 와인 2,000종, 취향 테스트와 와인 일기 포함 | 취향 테스트 답 조합 65,536가지에서 12유형이 약 8.3%씩 고르게 나옴 | [플레이](https://leejann-n.github.io/first-time-wine/) |
 
 <br/>
 
